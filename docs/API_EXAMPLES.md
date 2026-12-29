@@ -1,5 +1,7 @@
 # API Examples
 
+[中文示例：指定六爻、排盘响应与错误处理](API_EXAMPLES_ZH.md)
+
 These examples target a local server at `http://127.0.0.1:8000`.
 
 ## Automatic six-line generation
@@ -39,6 +41,8 @@ curl -s -X POST http://127.0.0.1:8000/api/paipan/ \
 ```
 
 ## Python client example
+
+This example requires `requests` (`python -m pip install requests`).
 
 ```python
 import requests
